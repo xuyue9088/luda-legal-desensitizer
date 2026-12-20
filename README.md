@@ -70,9 +70,10 @@ python3 desensitize.py restore \
   --output /tmp/final_contract.md
 ```
 
-### 4. 查看合规分级自检清单
+### 4. 查看合规分级自检清单与实操指南
 
-配套提供 [律师与法务 AI 发前脱敏分级与合规自检清单](docs/legal-compliance-checklist.md)，明确「禁止上公网 / 必须脱敏后使用 / 可直接处理」三级红线。
+- 配套提供 [律师与法务 AI 发前脱敏分级与合规自检清单](docs/legal-compliance-checklist.md)，明确「禁止上公网 / 必须脱敏后使用 / 可直接处理」三级红线；
+- 完整实操与律所团队落地方案见律己网络科技官网指南：[律师如何免费在本地给合同与卷宗脱敏再发给 AI？](https://lvjiai.com/insights/legal-document-local-desensitizer-guide/)。
 
 ---
 
